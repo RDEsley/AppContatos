@@ -4,6 +4,12 @@ Um aplicativo móvel nativo desenvolvido no **Android Studio** para o gerenciame
 
 ---
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Feito no curso de desenvolvimento Android da DIO para praticar listas e persistência local. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+---
+
 ## ✨ Recursos
 
 * **Lista de Contatos:** Exibição organizada dos contatos salvos.
@@ -13,7 +19,7 @@ Um aplicativo móvel nativo desenvolvido no **Android Studio** para o gerenciame
 ## 🛠️ Tecnologias Utilizadas
 
 * **IDE:** Android Studio.
-* **Linguagem:** Java / Kotlin (conforme o código atual do repo).
+* **Linguagem:** Java.
 * **UI:** XML Layouts para definição de telas.
 * **Versionamento:** Git e GitHub.
 
@@ -38,11 +44,21 @@ Um aplicativo móvel nativo desenvolvido no **Android Studio** para o gerenciame
 4. **Execute o App:**
    Clique no botão "Run" (ícone de play verde) para instalar no emulador ou dispositivo.
 
----
+## 🪪 Licença
 
-## 👨‍💻 Desenvolvedor
-
-**Richard Oliveira**
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE).
 
 ---
-Este projeto está sob a licença MIT.
+
+<div align="center">
+
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
+
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
+
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
+
+<sub>Feito em Brasília, DF</sub>
+
+</div>
